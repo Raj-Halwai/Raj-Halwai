@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="226" viewBox="0 0 840 226" role="img" aria-labelledby="title desc">
+<title id="title">Raj Halwai portfolio cover</title><desc id="desc">Abstract signal contours in lime on dark ink, with Raj Halwai's initials.</desc>
+<defs>
+  <linearGradient id="ink" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#171B33"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+  <linearGradient id="glow" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#C3F978" stop-opacity="0"/><stop offset=".48" stop-color="#C3F978"/><stop offset="1" stop-color="#C3F978" stop-opacity=".2"/></linearGradient>
+  <clipPath id="edge"><rect width="840" height="226" rx="24"/></clipPath>
+  <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.3" fill="#A8BBE9" opacity=".20"/></pattern>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="840" height="226" fill="url(#ink)"/>
+<rect x="236" width="604" height="226" fill="url(#grid)"/>
+<path d="M 194 223 C 330 249, 365 47, 505 32 S 675 144, 864 21" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.25"/>
+<path d="M 202 228 C 331.5 245, 371 51, 508 37 S 678 139, 867 29" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.271"/>
+<path d="M 210 233 C 333 241, 377 55, 511 42 S 681 134, 870 37" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.292"/>
+<path d="M 218 238 C 334.5 237, 383 59, 514 47 S 684 129, 873 45" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.313"/>
+<path d="M 226 243 C 336 233, 389 63, 517 52 S 687 124, 876 53" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.334"/>
+<path d="M 234 248 C 337.5 229, 395 67, 520 57 S 690 119, 879 61" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.355"/>
+<path d="M 242 253 C 339 225, 401 71, 523 62 S 693 114, 882 69" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.376"/>
+<path d="M 250 258 C 340.5 221, 407 75, 526 67 S 696 109, 885 77" fill="none" stroke="url(#glow)" stroke-width="2.1" opacity="0.95"/>
+<path d="M 258 263 C 342 217, 413 79, 529 72 S 699 104, 888 85" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.41800000000000004"/>
+<path d="M 266 268 C 343.5 213, 419 83, 532 77 S 702 99, 891 93" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.439"/>
+<path d="M 274 273 C 345 209, 425 87, 535 82 S 705 94, 894 101" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.46"/>
+<path d="M 282 278 C 346.5 205, 431 91, 538 87 S 708 89, 897 109" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.481"/>
+<path d="M 290 283 C 348 201, 437 95, 541 92 S 711 84, 900 117" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.502"/>
+<path d="M 298 288 C 349.5 197, 443 99, 544 97 S 714 79, 903 125" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.523"/>
+<path d="M 306 293 C 351 193, 449 103, 547 102 S 717 74, 906 133" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.544"/>
+<path d="M 314 298 C 352.5 189, 455 107, 550 107 S 720 69, 909 141" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.565"/>
+<path d="M 322 303 C 354 185, 461 111, 553 112 S 723 64, 912 149" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.5860000000000001"/>
+<path d="M 330 308 C 355.5 181, 467 115, 556 117 S 726 59, 915 157" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.607"/>
+<path d="M 338 313 C 357 177, 473 119, 559 122 S 729 54, 918 165" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.628"/>
+<path d="M 346 318 C 358.5 173, 479 123, 562 127 S 732 49, 921 173" fill="none" stroke="url(#glow)" stroke-width="1" opacity="0.649"/>
+<circle cx="549" cy="75" r="19" fill="none" stroke="#C3F978" opacity=".35"/><circle cx="549" cy="75" r="5.8" fill="#D9FF9B"/>
+<path d="M680 155h62v-23" fill="none" stroke="#8A9CBF" stroke-dasharray="4 6"/>
+<path d="M756 160h46m-23-23v46" fill="none" stroke="#A7B5D2" opacity=".55"/>
+<rect x="33" y="31" width="51" height="51" rx="13" fill="#D5FF92"/>
+<text x="58.5" y="63.5" text-anchor="middle" font-size="19" font-family="Arial,sans-serif" font-weight="700" letter-spacing="-1" fill="#11182A">RH</text>
+<text x="34" y="146" font-size="31" font-family="Arial,sans-serif" font-weight="700" letter-spacing="-1" fill="#F4F6FF">Selected work</text>
+<text x="35" y="181" font-size="21" font-family="Arial,sans-serif" fill="#B9C4E3">Data science · 2026</text>
+</g>
+<rect x=".5" y=".5" width="839" height="225" rx="23.5" fill="none" stroke="#8291B3" stroke-opacity=".42"/>
+</svg>

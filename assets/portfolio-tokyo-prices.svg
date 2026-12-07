@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="314" viewBox="0 0 840 314" role="img" aria-labelledby="title desc">
+<title id="title">Tokyo Airbnb: median nightly listing price</title><desc id="desc">Minato median nightly price is 29,564 yen and Ota is 14,500 yen. Subtitle: two Tokyo wards, Inside Airbnb, September 2026.</desc>
+<defs><linearGradient id="lime" x2="1" gradientUnits="objectBoundingBox"><stop stop-color="#BAF57E"/><stop offset="1" stop-color="#DEFFA5"/></linearGradient></defs>
+<rect x=".5" y=".5" width="839" height="313" rx="23.5" fill="#10172B" stroke="#444D69"/>
+<g font-family="Arial,sans-serif">
+<text x="35" y="53" fill="#F6F7FF" font-size="29" font-weight="700">Median nightly price</text>
+<text x="35" y="83" fill="#B6C3DE" font-size="21">Two Tokyo wards · September 2026</text>
+<path d="M199 119v122M359 119v122M519 119v122M679 119v122" fill="none" stroke="#3A4661" stroke-dasharray="3 6"/>
+<g fill="#F6F7FF" font-size="25" font-weight="700"><text x="35" y="156">Minato</text><text x="35" y="219">Ota</text></g>
+<rect x="199" y="129" width="473.024" height="35" rx="7" fill="url(#lime)"/>
+<rect x="199" y="192" width="232" height="35" rx="7" fill="#9BACEB"/>
+<g font-size="25" font-weight="700" fill="#F6F7FF"><text x="691" y="155">¥29,564</text><text x="448" y="218">¥14,500</text></g>
+<g font-size="19" fill="#B6C3DE"><text x="199" y="269" text-anchor="middle">¥0</text><text x="359" y="269" text-anchor="middle">¥10k</text><text x="519" y="269" text-anchor="middle">¥20k</text><text x="679" y="269" text-anchor="middle">¥30k</text></g>
+</g></svg>
