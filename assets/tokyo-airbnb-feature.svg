@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="348" viewBox="0 0 960 348" role="img" aria-label="Tokyo Airbnb Market Analysis | 33,413 listings | Selected median nightly prices: Minato ¥29,564 and Ota ¥14,500"><title>Tokyo Airbnb Market Analysis | 33,413 listings | Selected median nightly prices: Minato ¥29,564 and Ota ¥14,500</title><g font-family="Arial, Helvetica, sans-serif"><rect x="1" y="1" width="958" height="346" rx="16" fill="#12392f" stroke="#335b50" stroke-width="2"/>
+<path d="M502 32V316" stroke="#41685e"/>
+<text x="38" y="53" fill="#bde0d5" font-size="14" font-weight="700" letter-spacing="2">01  /  FEATURED CASE STUDY</text>
+<text x="37" y="116" fill="#fff" font-size="51" font-weight="700" letter-spacing="-1.4">Tokyo Airbnb</text>
+<text x="40" y="166" fill="#fff" font-size="43" font-weight="700" letter-spacing="-1">Market Analysis</text>
+<text x="40" y="215" fill="#d4ebe4" font-size="20">Premium nightly rates didn’t line up</text>
+<text x="40" y="244" fill="#d4ebe4" font-size="20">with the highest estimated occupancy.</text>
+<text x="40" y="303" fill="#a5ead4" font-size="14" font-weight="700" letter-spacing="1.1">33,413 LISTINGS  /  TABLEAU</text>
+<text x="536" y="66" fill="#d4ebe4" font-size="16" font-weight="700">Selected median nightly prices</text>
+<text x="536" y="113" fill="#fff" font-size="16">Minato</text><text x="912" y="113" text-anchor="end" fill="#fff" font-size="17" font-weight="700">¥29,564</text>
+<rect x="536" y="128" width="370" height="15" rx="4" fill="#b3e8d7"/>
+<text x="536" y="190" fill="#fff" font-size="16">Ota</text><text x="912" y="190" text-anchor="end" fill="#fff" font-size="17" font-weight="700">¥14,500</text>
+<rect x="536" y="205" width="181" height="15" rx="4" fill="#84b7a7"/>
+<path d="M536 263H912" stroke="#41685e"/>
+<text x="536" y="291" fill="#bde0d5" font-size="14">Inside Airbnb · September 2026 snapshot</text></g></svg>
