@@ -4,7 +4,7 @@
 
 # Raj Halwai
 
-[**View portfolio**](https://raj-halwai-portfolio.ruddyapple64.chatgpt.site)
+[**View portfolio**](https://raj-halwai.github.io/Raj-Halwai/)
 
 **M.Sc. Data Science · NMIMS, Mumbai**
 
