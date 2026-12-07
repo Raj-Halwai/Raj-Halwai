@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 248" width="960" height="248" role="img" aria-labelledby="ttl des">
+<title id="ttl">Raj Halwai — Data Science Portfolio</title><desc id="des">Machine learning, forecasting, and business intelligence.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101b32"/><stop offset="1" stop-color="#071020"/></linearGradient>
+<linearGradient id="ink" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#6ee7b7"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+<pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#263953" stroke-opacity=".6"/></pattern>
+<clipPath id="frame"><rect x="1" y="1" width="958" height="246" rx="23"/></clipPath>
+</defs>
+<g clip-path="url(#frame)"><rect width="960" height="248" fill="url(#bg)"/>
+<rect x="632" width="328" height="248" fill="url(#grid)"/>
+<path fill="#58efd0" fill-opacity=".055" d="M650 187L710 167L755 180L815 108L861 124L928 60V248H650Z"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M650 187L710 167L755 180L815 108L861 124L928 60" stroke="url(#ink)" stroke-width="3.5"/><path d="M653 208L713 195L755 206L815 162L861 169L929 125" stroke="#7891b4" stroke-width="2" stroke-dasharray="6 8"/></g>
+<g fill="#101b32" stroke="#7cebd3" stroke-width="2"><circle cx="710" cy="167" r="4"/><circle cx="815" cy="108" r="5"/><circle cx="928" cy="60" r="5"/></g>
+<rect x="41" y="38" rx="10" width="181" height="28" fill="#183a42"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="55" y="57" fill="#b0ffdf" font-size="12" font-weight="700" letter-spacing="1.45">DATA SCIENCE PORTFOLIO</text>
+<text x="40" y="129" fill="#f1f6ff" font-size="66" font-weight="750" letter-spacing="-2">Raj Halwai</text>
+<text x="44" y="169" fill="#c7d5eb" font-size="23">Machine learning · Forecasting · Business intelligence</text>
+<text x="44" y="211" fill="#8af0d8" font-size="16" font-weight="650">M.Sc. Data Science @ NMIMS  /  Mumbai, India</text>
+</g>
+</g><rect x="1" y="1" width="958" height="246" rx="23" fill="none" stroke="#334665" stroke-width="2"/>
+</svg>
