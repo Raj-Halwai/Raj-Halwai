@@ -1,28 +1,23 @@
-<h1 align="center">Hi 👋, I'm Raj Halwai</h1>
-<h3 align="center">🎓 BSc IT Student | 💻 Aspiring Data Scientist | 📍 MVLU College, Mumbai</h3>
+# Raj Halwai
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=raj-halwai&label=Profile%20views&color=0e75b6&style=flat" alt="raj-halwai" /> </p>
+**M.Sc. Data Science student at NMIMS, Mumbai**  
+Python · SQL · scikit-learn · Power BI
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=raj-halwai" alt="raj-halwai" /></a> </p>
+I build and evaluate machine learning models, then use dashboards to explain what the results mean for a business. I'm looking for **Data Science and Analytics internships**.
 
-<p align="left"> <a href="https://twitter.com/rajhalwai2" target="blank"><img src="https://img.shields.io/twitter/follow/rajhalwai2?logo=twitter&style=for-the-badge" alt="rajhalwai2" /></a> </p>
+## Selected projects
 
-- 📫 Reach me at: **rajhalwai5@gmail.com.**
+| Project | What I built and measured |
+| --- | --- |
+| **[Customer Churn Prediction](https://github.com/Raj-Halwai/Customer-Churn-Prediction-System)** · [Run or read the notebook](https://github.com/Raj-Halwai/Customer-Churn-Prediction-System/blob/b8bb6d2fc40ce82b6a97ee63244b302db9007990/Customer_Churn_Prediction_Full_Updated.ipynb) | Compared three models on a held-out set of **1,402 customers**. Logistic Regression reached **64.3% average precision** vs. a **26.5% no-skill baseline**. Includes a precision–recall chart and a CSV export for Power BI. |
+| **[Retail Sales Forecasting](https://www.linkedin.com/posts/raj-halwai05_retail-sales-forecasting-activity-7487383779121147905-or0_)** | Compared ARIMA, a moving-average baseline, and linear regression. ARIMA had the lowest forecast error: **28.12% MAPE** vs. **31.31%** and **35.52%**, respectively. |
+| **[Google Play Store Analytics](https://github.com/Raj-Halwai/Google-PlayStore-Analytics)** · [Notebook](https://github.com/Raj-Halwai/Google-PlayStore-Analytics/blob/main/Google-Playstore-Analytics.ipynb) | Built six Plotly analyses during my NullClass internship. In a filtered comparison of three paid-app categories, **Personalization** had the highest average recorded installs (**670,000**). |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/rajhalwai2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="rajhalwai2" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/raj-halwai-ab0100299/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/raj-halwai-ab0100299/" height="30" width="40" /></a>
-<a href="https://kaggle.com/rajhalwai" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="rajhalwai" height="30" width="40" /></a>
-<a href="https://instagram.com/_raj_.011" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_raj_.011" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/rajhalwai5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="rajhalwai5" height="30" width="40" /></a>
-</p>
+## Tools
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+- **Analysis and modeling:** Python, SQL, pandas, NumPy, scikit-learn
+- **Dashboards and visualization:** Power BI, Plotly, Tableau
+- **Project notebooks:** Jupyter and Google Colab
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=raj-halwai&show_icons=true&locale=en&layout=compact" alt="raj-halwai" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=raj-halwai&show_icons=true&locale=en" alt="raj-halwai" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=raj-halwai&" alt="raj-halwai" /></p>
+More experiments: [100 Days of ML](https://github.com/Raj-Halwai/100-Days-Of-ML)  
+Connect with me on [LinkedIn](https://www.linkedin.com/in/raj-halwai05/).
