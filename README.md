@@ -1,23 +1,44 @@
-# Raj Halwai
+<img src="./assets/portfolio-banner.svg" width="960" alt="Raj Halwai | Data Science Portfolio: machine learning, forecasting, and business intelligence">
 
-**M.Sc. Data Science student at NMIMS, Mumbai**  
-Python · SQL · scikit-learn · Power BI
+**M.Sc. Data Science at NMIMS, Mumbai** · Open to **Data Science and Analytics internships**
 
-I build and evaluate machine learning models, then use dashboards to explain what the results mean for a business. I'm looking for **Data Science and Analytics internships**.
+I build models, compare them against simple baselines, and use dashboards to explain what the results can and cannot support.
 
-## Selected projects
+[**Featured case study**](#01-customer-churn-prediction) · [**Project index**](#02-project-index) · [**LinkedIn**](https://www.linkedin.com/in/raj-halwai05/)
 
-| Project | What I built and measured |
-| --- | --- |
-| **[Customer Churn Prediction](https://github.com/Raj-Halwai/Customer-Churn-Prediction-System)** · [Run or read the notebook](https://github.com/Raj-Halwai/Customer-Churn-Prediction-System/blob/b8bb6d2fc40ce82b6a97ee63244b302db9007990/Customer_Churn_Prediction_Full_Updated.ipynb) | Compared three models on a held-out set of **1,402 customers**. Logistic Regression reached **64.3% average precision** vs. a **26.5% no-skill baseline**. Includes a precision–recall chart and a CSV export for Power BI. |
-| **[Retail Sales Forecasting](https://www.linkedin.com/posts/raj-halwai05_retail-sales-forecasting-activity-7487383779121147905-or0_)** | Compared ARIMA, a moving-average baseline, and linear regression. ARIMA had the lowest forecast error: **28.12% MAPE** vs. **31.31%** and **35.52%**, respectively. |
-| **[Google Play Store Analytics](https://github.com/Raj-Halwai/Google-PlayStore-Analytics)** · [Notebook](https://github.com/Raj-Halwai/Google-PlayStore-Analytics/blob/main/Google-Playstore-Analytics.ipynb) | Built six Plotly analyses during my NullClass internship. In a filtered comparison of three paid-app categories, **Personalization** had the highest average recorded installs (**670,000**). |
+## 01. Customer Churn Prediction
 
-## Tools
+**Question:** Can a model rank likely churners better than a no-skill baseline on the IBM Telco sample?
 
-- **Analysis and modeling:** Python, SQL, pandas, NumPy, scikit-learn
-- **Dashboards and visualization:** Power BI, Plotly, Tableau
-- **Project notebooks:** Jupyter and Google Colab
+<img src="./assets/churn-model-comparison.svg" width="780" alt="Average precision on a 1,402-customer holdout: Logistic Regression 64.3%, XGBoost 59.0%, Random Forest 57.7%, no-skill baseline 26.5%.">
 
-More experiments: [100 Days of ML](https://github.com/Raj-Halwai/100-Days-Of-ML)  
-Connect with me on [LinkedIn](https://www.linkedin.com/in/raj-halwai05/).
+- **Evaluation:** Compared three classifiers on the same stratified 80/20 split. Encoders and scaling were fitted on training data only; customer IDs and target-derived fields were excluded from model inputs.
+- **Result:** Logistic Regression led at **64.3% average precision** versus **26.5%** for the no-skill baseline. At a 0.50 cutoff, it identified **201 of 371** churners on the test set. That cutoff is illustrative; these are internal holdout results, not production validation.
+- **Deliverables:** A reproducible notebook, precision–recall curves, a confusion matrix, and an export for the Power BI dashboard.
+
+[**Open the verified notebook →**](https://github.com/Raj-Halwai/Customer-Churn-Prediction-System/blob/b8bb6d2fc40ce82b6a97ee63244b302db9007990/Customer_Churn_Prediction_Full_Updated.ipynb) · [Project repository](https://github.com/Raj-Halwai/Customer-Churn-Prediction-System)
+
+## 02. Project index
+
+### Retail Sales Forecasting
+Benchmarked ARIMA against a moving average and linear regression. **ARIMA: 28.12% MAPE**, versus **31.31%** and **35.52%** for the respective baselines. Built a Power BI view for sales, inventory, and restock signals.  
+[Project walkthrough and dashboard →](https://www.linkedin.com/posts/raj-halwai05_retail-sales-forecasting-activity-7487383779121147905-or0_)
+
+### Google Play Store Analytics · NullClass Internship
+Built six Plotly analyses covering app metrics, reviews, and trends. Within a filtered comparison of three paid-app categories, Personalization had the highest average recorded installs (**670,000**). The notebook includes the filters and saved output.  
+[Repository →](https://github.com/Raj-Halwai/Google-PlayStore-Analytics) · [Analysis notebook](https://github.com/Raj-Halwai/Google-PlayStore-Analytics/blob/main/Google-Playstore-Analytics.ipynb)
+
+### 100 Days of ML
+An ongoing collection of hands-on ML experiments and project notebooks.  
+[Browse experiments →](https://github.com/Raj-Halwai/100-Days-Of-ML)
+
+## 03. Toolkit
+
+| Work | Tools |
+| :--- | :--- |
+| Data analysis | Python, SQL, pandas, NumPy |
+| Modeling and evaluation | scikit-learn, XGBoost, ARIMA |
+| Dashboards and visualization | Power BI, Tableau, Plotly, Matplotlib |
+| Reproducible notebooks | Jupyter, Google Colab, Git |
+
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/raj-halwai05/)
