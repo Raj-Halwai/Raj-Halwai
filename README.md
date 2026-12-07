@@ -4,6 +4,8 @@
 
 # Raj Halwai
 
+[**View portfolio**](https://raj-halwai-portfolio.ruddyapple64.chatgpt.site)
+
 **M.Sc. Data Science · NMIMS, Mumbai**
 
 I build models and dashboards for questions like **which customers are likely to leave, where demand is strongest, and what to stock next**.
